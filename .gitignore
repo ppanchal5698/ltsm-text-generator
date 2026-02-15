@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data and Outputs (often ignored in data science projects)
+data/
+outputs/
+
+# OS specific
+.DS_Store
+Thumbs.db
